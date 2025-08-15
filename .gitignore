@@ -1,0 +1,37 @@
+# Build artifacts
+expense-tracker
+build/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Test files
+test_expenses.csv
+*.csv
+
+# Database files (optional - uncomment if you don't want to track the actual database)
+# ~/.expense_tracker/ 
